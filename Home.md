@@ -1,4 +1,1 @@
-# ¡Bienvenidos a la Dulceria-Umpa-Lumpas!
-# Karen Bermúdez-Alexandra Prada-Jhon Rodriguez
-# 
-![image](https://user-images.githubusercontent.com/126007011/224506709-dd3cd0b5-6c04-4d97-8b98-8e40e8085292.png)
+# [Bienvenida Wiki.pdf](https://github.com/karenb1404/Dulceria-Umpa-Lumpas/files/11206113/Bienvenida.Wiki.pdf)
