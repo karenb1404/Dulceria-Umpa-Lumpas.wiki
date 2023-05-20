@@ -24,7 +24,7 @@
 # Consulta
 ![Consulta 2](https://github.com/karenb1404/Dulceria-Umpa-Lumpas/assets/126007011/bdae8881-d713-44dc-9b81-b7c7255f5fcf)
 
-#Resultado 
+# Resultado 
 ![Resultado consulta 2](https://github.com/karenb1404/Dulceria-Umpa-Lumpas/assets/126007011/76a69106-489a-4527-a833-4b6efbeb83f9)
 
 # Tercer enunciado
@@ -33,10 +33,10 @@
 |-------------------------|-------------------------------|
 |Consultar el nombre y el correo electrónico que recibieron el mensaje de bienvenida.             | Se presentará el nombre y el correo electrónico de los clientes que recibieron el siguiente mensaje: “¡GRAN INAUGURACIÓN! Tenemos el gusto de invitarlos a la gran inauguración de nuestra tienda, tendremos excelentes actividades y descuentos”|
 
-#Consulta 
+# Consulta 
 ![image](https://github.com/karenb1404/Dulceria-Umpa-Lumpas/assets/126007011/3ea0ab45-c14d-4871-a9ca-1f7943d6cf9d)
 
-#Resultado 
+# Resultado 
 ![image](https://github.com/karenb1404/Dulceria-Umpa-Lumpas/assets/126007011/1e9c8b82-b93f-4fe8-bd54-509d4fddb3ef)
 
 # Cuarto enunciado
@@ -45,10 +45,10 @@
 |-------------------------|-------------------------------|
 |4.	Consultar que productos son de la marca Ramo                  | Se presentará el listado de los productos de la marca ramo con la siguiente información: <br> - Tipo del producto <br> - Nombre del Producto <br> -Referencia <br> - Costo|
 
-#Consulta 
+# Consulta 
 ![Captura de pantalla 2023-05-20 134806](https://github.com/karenb1404/Dulceria-Umpa-Lumpas/assets/126007011/c43f699d-f2c2-4d31-ab4d-3df9d25807ed)
 
-#Resultado 
+# Resultado 
 ![Captura de pantalla 2023-05-20 134933](https://github.com/karenb1404/Dulceria-Umpa-Lumpas/assets/126007011/003629e5-1dff-4b6b-93a8-9d349d287274)
 
 # Quinto enunciado
