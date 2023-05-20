@@ -57,6 +57,9 @@
 |-------------------------|-------------------------------|
 |Consultar la suma de productos kinder                   |  Se presentará el listado de los productos de la marca kinder|
 
-# Comentarios
+# Consulta 
+![cap](https://github.com/karenb1404/Dulceria-Umpa-Lumpas/assets/126007011/9f0a9c33-35e3-41e1-826c-fec738572881)
 
-Sucedio mdjksd sdnfjk sdfmnsvjknds 
+# Resultado 
+![2222](https://github.com/karenb1404/Dulceria-Umpa-Lumpas/assets/126007011/5ab0c850-572e-400c-8bc0-fe99a15c34e3)
+
