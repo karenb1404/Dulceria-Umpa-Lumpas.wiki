@@ -12,7 +12,8 @@
 
 # Resultado
 
-![Resultado consulta 1](https://github.com/karenb1404/Dulceria-Umpa-Lumpas/assets/126007011/19410578-27e6-4c16-aaf2-a135caebd4ab)
+![res](https://github.com/karenb1404/Dulceria-Umpa-Lumpas/assets/126007011/8c18b7b2-069d-4668-b1b3-9b041e2d455a)
+
 
 
 # Segundo enunciado
