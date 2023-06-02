@@ -6,13 +6,15 @@
 
 # Consulta
 
-![Consulta 1](https://github.com/karenb1404/Dulceria-Umpa-Lumpas/assets/126007011/e2809949-8830-45a9-af67-68917e893047)
+![image](https://github.com/karenb1404/Dulceria-Umpa-Lumpas/assets/125815483/3a516df6-f452-4bd0-9d60-feb8aef87244)
+
 
 
 
 # Resultado
 
-![res](https://github.com/karenb1404/Dulceria-Umpa-Lumpas/assets/126007011/8c18b7b2-069d-4668-b1b3-9b041e2d455a)
+![image](https://github.com/karenb1404/Dulceria-Umpa-Lumpas/assets/125815483/1ea9b14c-f831-40c1-ad60-fcd9a1f99e32)
+
 
 
 
