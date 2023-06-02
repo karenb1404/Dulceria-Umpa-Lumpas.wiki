@@ -2,7 +2,7 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-|1.	Averiguar el promedio de pedidos donde el proveedor contenga la palabra dulces en su nombre                  | Se presentará el listado de los proveedores que contengan la palabra dulces en su nombre: <br> - Nombre del proveedor <br> - Número de factura <br> - Nombre del cliente|
+|1.	Averiguar el promedio de pedidos donde el proveedor contenga la palabra dulces en su nombre                  | Se presentará el listado de los proveedores que contengan la palabra dulces en su nombre: <br> - Nombre del proveedor <br> - Número de factura|
 
 # Consulta
 
