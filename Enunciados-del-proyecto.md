@@ -52,7 +52,7 @@
 ![Captura de pantalla 2023-05-20 134806](https://github.com/karenb1404/Dulceria-Umpa-Lumpas/assets/126007011/c43f699d-f2c2-4d31-ab4d-3df9d25807ed)
 
 # Resultado 
-![Captura de pantalla 2023-05-20 134933](https://github.com/karenb1404/Dulceria-Umpa-Lumpas/assets/126007011/003629e5-1dff-4b6b-93a8-9d349d287274)
+<img width="511" alt="image" src="https://github.com/karenb1404/Dulceria-Umpa-Lumpas/assets/126007011/2cc2a902-99a9-47c6-882b-f903f031215b">
 
 # Quinto enunciado
 
